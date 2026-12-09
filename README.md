@@ -39,6 +39,19 @@ To rebuild the package, ZIP the contents of `workflow/` at the archive root and 
 
 The wrapper was tested against the installed Unit Converter 2025.1 for Celsius/Fahrenheit conversions in both directions, negative temperatures, kilometer-to-mile conversion, and exclusion of ordinary arithmetic. Live Alfred search interaction was not independently verified through UI automation.
 
+## FAQ
+
+**How do I convert units in Alfred without typing `conv`?**
+Install this workflow next to Alfred's official Unit Converter, then type conversions straight into Alfred's search: `37 c to f`, `10 km to miles`. Press ↩ to copy the result.
+
+**Does it interfere with Alfred's calculator?**
+No. Plain arithmetic like `25*4` gets no result from this workflow and stays with Alfred.
+
+**What do I need?**
+Alfred 5.1 or later with the Powerpack on macOS 13 or later, plus the official Unit Converter workflow.
+
+More Mac tools from Bhron: [bhron.org/productivity](https://bhron.org/productivity/) · [all Bhron projects on GitHub](https://github.com/Bhron-LLC).
+
 ## Credits
 
 The conversion engine is provided by [Vítor Galvão / the Alfred Team](https://github.com/alfredapp/unit-converter-workflow). This repository contains only the companion wrapper and Alfred configuration; it does not redistribute their engine or artwork.
